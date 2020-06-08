@@ -276,7 +276,7 @@ navigate.newStackToGo(
 </details>
 
 ## Wiki in progress...
-* [Navigator]()
+* [Navigator](https://github.com/Wottrich/NetunoNavigationPod/wiki/Navigator)
 	* [.To(...)]()
 	* [.ToGo(...)]()
 	* [.newStack(...)]()
