@@ -7,6 +7,10 @@
 ![platform](https://img.shields.io/badge/platform-iOS-blue.svg)
 [![Open Source Love](https://badges.frapsoft.com/os/v2/open-source.svg?v=103)](https://github.com/wottrich/NetunoNavigationPod)
 
+[Actions:](https://github.com/Wottrich/NetunoNavigationPod/actions)
+
+![Swift: master](https://github.com/Wottrich/NetunoNavigationPod/workflows/Swift/badge.svg?branch=master)
+
 # 🔱 NetunoNavigation 🔱
 Navigate like a god.
 
@@ -275,7 +279,7 @@ navigate.newStackToGo(
 
 </details>
 
-## Wiki
+## [Wiki](https://github.com/Wottrich/NetunoNavigationPod/wiki)
 * [Navigator](https://github.com/Wottrich/NetunoNavigationPod/wiki/Navigator)
 	* [.To(...)](https://github.com/Wottrich/NetunoNavigationPod/wiki/.to)
 	* [.ToGo(...)](https://github.com/Wottrich/NetunoNavigationPod/wiki/.toGo)
